@@ -13,17 +13,13 @@ public:
             }
         }
 
+        string ans;
         while(!st.empty()){
-            int x = st.top();
+            ans += st.top();
             st.pop();
-            s2.push(x);
         }
 
-        string ans;
-        while(!s2.empty()){
-            ans += s2.top();
-            s2.pop();
-        }
+        reverse(ans.begin(), ans.end());
 
         return ans;
     }
